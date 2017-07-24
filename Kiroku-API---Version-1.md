@@ -7,6 +7,10 @@ The API uses token-based authentication. All requests should specify the `Authen
 
 ## Record a Context
 
+```
+POST /api/v1/contexts
+```
+
 ### Input
 ```
 {
