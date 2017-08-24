@@ -14,7 +14,8 @@ POST /api/v1/contexts
 ### Input
 ```
 {
-  "lookup": "ことば"                   // word to lookup
+  "lookup": "ことば",                   // word to lookup
+  "hint": "言葉",                    // string to disambiguate lookup
   "context": {
     "content": "この言葉の読み方は？", // context where the lookup appears in
     "url": "http://www.example.com"  // url where the content appears
@@ -37,3 +38,5 @@ POST /api/v1/contexts
   }
 }
 ```
+
+2017-8-24 Added optional `hint` parameter.
